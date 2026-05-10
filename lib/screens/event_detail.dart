@@ -261,7 +261,10 @@ class EventDetailPage extends StatelessWidget {
               );
             },
             style: ElevatedButton.styleFrom(backgroundColor: Colors.deepPurple),
-            child: const Text('Login'),
+            child: const Text(
+    'Login',
+    style: TextStyle(color: Color.fromARGB(255, 184, 183, 186)),  
+  ),
           ),
         ],
       ),
